@@ -1,0 +1,192 @@
+{
+  "current_beliefs": {
+    "active_hypotheses": [],
+    "system_health_score": 1.0,
+    "uncertainty_level": 0.0,
+    "last_updated": 1769892791353
+  },
+  "active_interventions": [
+    {
+      "success": true,
+      "intervention_id": "4c1064f4-3688-400b-80da-00984fe26d41",
+      "executed_at": 1769892775390,
+      "expires_at": null,
+      "rollback_conditions": [
+        {
+          "type": "time_based",
+          "threshold": null,
+          "metric": null,
+          "description": "Manual rollback only"
+        }
+      ],
+      "actual_parameters": {
+        "severity": "low",
+        "reason": "minimum_action_frequency",
+        "message": "No anomalies detected but minimum action frequency rule triggered"
+      },
+      "error": null
+    }
+  ],
+  "recent_observations": {
+    "transactions": [
+      {
+        "transaction_id": "txn_1769892779961_38052",
+        "timestamp": 1769892782027,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 194,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "ICICI",
+        "merchant_id": "merchant_8",
+        "amount": 116.02168723148989,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892779961_38053",
+        "timestamp": 1769892782077,
+        "outcome": "soft_fail",
+        "error_code": "ERR_2874",
+        "latency_ms": 180,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "ICICI",
+        "merchant_id": "merchant_5",
+        "amount": 251.02857831086249,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892779961_38054",
+        "timestamp": 1769892782127,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 184,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "ICICI",
+        "merchant_id": "merchant_3",
+        "amount": 831.4471659273925,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892779961_38055",
+        "timestamp": 1769892782178,
+        "outcome": "soft_fail",
+        "error_code": "ERR_3468",
+        "latency_ms": 224,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "ICICI",
+        "merchant_id": "merchant_5",
+        "amount": 382.5780009112111,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892779961_38056",
+        "timestamp": 1769892782228,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 177,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "SBI",
+        "merchant_id": "merchant_5",
+        "amount": 171.56196212664443,
+        "geography": "US"
+      },
+      {
+        "transaction_id": "txn_1769892779961_38057",
+        "timestamp": 1769892782278,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 184,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_20",
+        "amount": 458.4628418493557,
+        "geography": "US"
+      },
+      {
+        "transaction_id": "txn_1769892779961_38058",
+        "timestamp": 1769892782329,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 225,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_6",
+        "amount": 365.1720840495697,
+        "geography": "US"
+      },
+      {
+        "transaction_id": "txn_1769892779961_38059",
+        "timestamp": 1769892782379,
+        "outcome": "hard_fail",
+        "error_code": "ERR_5963",
+        "latency_ms": 243,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_9",
+        "amount": 46.524630796228266,
+        "geography": "US"
+      },
+      {
+        "transaction_id": "txn_1769892779961_38060",
+        "timestamp": 1769892782430,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 205,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "SBI",
+        "merchant_id": "merchant_18",
+        "amount": 928.4803928603692,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892779961_38061",
+        "timestamp": 1769892782480,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 228,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "SBI",
+        "merchant_id": "merchant_17",
+        "amount": 13.115997946471552,
+        "geography": "EU"
+      }
+    ],
+    "time_range_ms": [
+      1769892782027,
+      1769892791353
+    ],
+    "aggregate_stats": {
+      "total_transactions": 7006,
+      "success_count": 6392,
+      "soft_fail_count": 428,
+      "hard_fail_count": 186,
+      "success_rate": 0.9123608335712247,
+      "avg_latency_ms": 202.4249214958607,
+      "p95_latency_ms": 311.0,
+      "p99_latency_ms": 354.0,
+      "avg_retry_count": 0.10676562946046246,
+      "unique_issuers": 4,
+      "unique_methods": 1
+    }
+  },
+  "model_parameters": {
+    "anomaly_threshold": 2.0,
+    "min_confidence_for_action": 0.7,
+    "max_blast_radius_for_autonomy": 0.3,
+    "learning_rate": 0.1,
+    "conservativeness_level": 0.5
+  },
+  "last_updated": 1769892791353,
+  "nrv_projection": 0.0,
+  "z_score": 0.0,
+  "risk_acknowledged": false
+}

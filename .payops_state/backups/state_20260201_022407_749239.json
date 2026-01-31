@@ -1,0 +1,212 @@
+{
+  "current_beliefs": {
+    "active_hypotheses": [],
+    "system_health_score": 1.0,
+    "uncertainty_level": 0.0,
+    "last_updated": 1769892839641
+  },
+  "active_interventions": [
+    {
+      "success": true,
+      "intervention_id": "4c1064f4-3688-400b-80da-00984fe26d41",
+      "executed_at": 1769892775390,
+      "expires_at": null,
+      "rollback_conditions": [
+        {
+          "type": "time_based",
+          "threshold": null,
+          "metric": null,
+          "description": "Manual rollback only"
+        }
+      ],
+      "actual_parameters": {
+        "severity": "low",
+        "reason": "minimum_action_frequency",
+        "message": "No anomalies detected but minimum action frequency rule triggered"
+      },
+      "error": null
+    },
+    {
+      "success": true,
+      "intervention_id": "4751ae6f-99de-4464-ad32-71041ec0c741",
+      "executed_at": 1769892823606,
+      "expires_at": null,
+      "rollback_conditions": [
+        {
+          "type": "time_based",
+          "threshold": null,
+          "metric": null,
+          "description": "Manual rollback only"
+        }
+      ],
+      "actual_parameters": {
+        "severity": "low",
+        "reason": "minimum_action_frequency",
+        "message": "No anomalies detected but minimum action frequency rule triggered"
+      },
+      "error": null
+    }
+  ],
+  "recent_observations": {
+    "transactions": [
+      {
+        "transaction_id": "txn_1769892828229_74061",
+        "timestamp": 1769892831554,
+        "outcome": "soft_fail",
+        "error_code": "ERR_2773",
+        "latency_ms": 190,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "AXIS",
+        "merchant_id": "merchant_4",
+        "amount": 167.0394213389447,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892828229_74062",
+        "timestamp": 1769892831604,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 139,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_7",
+        "amount": 599.3811020316814,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892828229_74063",
+        "timestamp": 1769892831654,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 126,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_3",
+        "amount": 991.8170154272522,
+        "geography": "US"
+      },
+      {
+        "transaction_id": "txn_1769892828229_74064",
+        "timestamp": 1769892831705,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 149,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_16",
+        "amount": 877.2153237782676,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892828229_74065",
+        "timestamp": 1769892831755,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 208,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "AXIS",
+        "merchant_id": "merchant_17",
+        "amount": 864.1947864776978,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892828229_74066",
+        "timestamp": 1769892831806,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 162,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "AXIS",
+        "merchant_id": "merchant_11",
+        "amount": 462.43692486565334,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892828229_74067",
+        "timestamp": 1769892831856,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 148,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "SBI",
+        "merchant_id": "merchant_13",
+        "amount": 685.1048466999808,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892828229_74068",
+        "timestamp": 1769892831906,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 124,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "SBI",
+        "merchant_id": "merchant_17",
+        "amount": 834.1025569187229,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892828229_74069",
+        "timestamp": 1769892831957,
+        "outcome": "soft_fail",
+        "error_code": "ERR_1012",
+        "latency_ms": 213,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "AXIS",
+        "merchant_id": "merchant_19",
+        "amount": 874.2641120124777,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892828229_74070",
+        "timestamp": 1769892832007,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 173,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "AXIS",
+        "merchant_id": "merchant_5",
+        "amount": 320.20534234750056,
+        "geography": "ASIA"
+      }
+    ],
+    "time_range_ms": [
+      1769892831554,
+      1769892839641
+    ],
+    "aggregate_stats": {
+      "total_transactions": 7027,
+      "success_count": 6315,
+      "soft_fail_count": 501,
+      "hard_fail_count": 211,
+      "success_rate": 0.8986765333712822,
+      "avg_latency_ms": 196.69247189412266,
+      "p95_latency_ms": 294.0,
+      "p99_latency_ms": 340.0,
+      "avg_retry_count": 0.12836203216166217,
+      "unique_issuers": 4,
+      "unique_methods": 1
+    }
+  },
+  "model_parameters": {
+    "anomaly_threshold": 2.0,
+    "min_confidence_for_action": 0.7,
+    "max_blast_radius_for_autonomy": 0.3,
+    "learning_rate": 0.1,
+    "conservativeness_level": 0.5
+  },
+  "last_updated": 1769892839641,
+  "nrv_projection": 0.0,
+  "z_score": 0.0,
+  "risk_acknowledged": false
+}

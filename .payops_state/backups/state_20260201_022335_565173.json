@@ -1,0 +1,192 @@
+{
+  "current_beliefs": {
+    "active_hypotheses": [],
+    "system_health_score": 1.0,
+    "uncertainty_level": 0.0,
+    "last_updated": 1769892807491
+  },
+  "active_interventions": [
+    {
+      "success": true,
+      "intervention_id": "4c1064f4-3688-400b-80da-00984fe26d41",
+      "executed_at": 1769892775390,
+      "expires_at": null,
+      "rollback_conditions": [
+        {
+          "type": "time_based",
+          "threshold": null,
+          "metric": null,
+          "description": "Manual rollback only"
+        }
+      ],
+      "actual_parameters": {
+        "severity": "low",
+        "reason": "minimum_action_frequency",
+        "message": "No anomalies detected but minimum action frequency rule triggered"
+      },
+      "error": null
+    }
+  ],
+  "recent_observations": {
+    "transactions": [
+      {
+        "transaction_id": "txn_1769892795823_49913",
+        "timestamp": 1769892798138,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 153,
+        "retry_count": 3,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_19",
+        "amount": 360.1744988472319,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892795823_49914",
+        "timestamp": 1769892798188,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 208,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "AXIS",
+        "merchant_id": "merchant_2",
+        "amount": 296.59490993961117,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892795823_49915",
+        "timestamp": 1769892798238,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 177,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "SBI",
+        "merchant_id": "merchant_17",
+        "amount": 41.06774549314194,
+        "geography": "US"
+      },
+      {
+        "transaction_id": "txn_1769892795823_49916",
+        "timestamp": 1769892798289,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 196,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "AXIS",
+        "merchant_id": "merchant_16",
+        "amount": 154.67956083126546,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892795823_49917",
+        "timestamp": 1769892798339,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 128,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_13",
+        "amount": 874.9605463188108,
+        "geography": "US"
+      },
+      {
+        "transaction_id": "txn_1769892795823_49918",
+        "timestamp": 1769892798389,
+        "outcome": "hard_fail",
+        "error_code": "ERR_6227",
+        "latency_ms": 149,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "ICICI",
+        "merchant_id": "merchant_4",
+        "amount": 137.07166723756592,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892795823_49919",
+        "timestamp": 1769892798440,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 153,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_1",
+        "amount": 904.0079246263534,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892795823_49920",
+        "timestamp": 1769892798490,
+        "outcome": "success",
+        "error_code": null,
+        "latency_ms": 192,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "ICICI",
+        "merchant_id": "merchant_4",
+        "amount": 540.7128757755466,
+        "geography": "EU"
+      },
+      {
+        "transaction_id": "txn_1769892795823_49921",
+        "timestamp": 1769892798540,
+        "outcome": "soft_fail",
+        "error_code": "ERR_4686",
+        "latency_ms": 121,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_18",
+        "amount": 831.5441165956817,
+        "geography": "ASIA"
+      },
+      {
+        "transaction_id": "txn_1769892795823_49922",
+        "timestamp": 1769892798591,
+        "outcome": "soft_fail",
+        "error_code": "ERR_7436",
+        "latency_ms": 115,
+        "retry_count": 0,
+        "payment_method": "card",
+        "issuer": "HDFC",
+        "merchant_id": "merchant_9",
+        "amount": 188.39490857674005,
+        "geography": "EU"
+      }
+    ],
+    "time_range_ms": [
+      1769892798138,
+      1769892807491
+    ],
+    "aggregate_stats": {
+      "total_transactions": 7082,
+      "success_count": 6389,
+      "soft_fail_count": 491,
+      "hard_fail_count": 202,
+      "success_rate": 0.9021462863597853,
+      "avg_latency_ms": 203.36783394521322,
+      "p95_latency_ms": 302.0,
+      "p99_latency_ms": 337.0,
+      "avg_retry_count": 0.12157582603784242,
+      "unique_issuers": 4,
+      "unique_methods": 1
+    }
+  },
+  "model_parameters": {
+    "anomaly_threshold": 2.0,
+    "min_confidence_for_action": 0.7,
+    "max_blast_radius_for_autonomy": 0.3,
+    "learning_rate": 0.1,
+    "conservativeness_level": 0.5
+  },
+  "last_updated": 1769892807491,
+  "nrv_projection": 0.0,
+  "z_score": 0.0,
+  "risk_acknowledged": false
+}
